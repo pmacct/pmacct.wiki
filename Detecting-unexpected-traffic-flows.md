@@ -1,6 +1,6 @@
 #Detecting unexpected traffic flows (routing violations)
 
-Unexpected traffic flows are flows that conflict with the policy of operators. The typical example of these flows is traffic between two non-customer neighbors of a network (e.g. transit provider to a settlement-free peer), or any other one producing revenue leaks. Unexpected traffic flows can occur due to a number of reasons including pointing of default routes, erroneous routing configurations, and advertisement of more specific routes in combination with BGP scoping services. A detailed description of unexpected traffic triggered by the latter can be found here.
+Unexpected traffic flows are flows that conflict with the policy of operators. The typical example of these flows is traffic between two non-customer neighbors of a network (e.g. transit provider to a settlement-free peer), or any other one producing revenue leaks. Unexpected traffic flows can occur due to a number of reasons including pointing of default routes, erroneous routing configurations, and advertisement of more specific routes in combination with BGP scoping services. A detailed description of unexpected traffic triggered by the latter can be found [here](https://tools.ietf.org/html/draft-ietf-grow-filtering-threats-07).
 
 Detecting unexpected traffic flows should be an integral part of the day-to-day monitoring of an Internet service provider backone that is transiting public Internet IPv4/IPv6 traffic.
 
