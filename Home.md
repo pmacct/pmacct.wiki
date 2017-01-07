@@ -3,7 +3,7 @@ Welcome to the pmacct ([1](http://www.pmacct.net/), [2](https://github.com/pmacc
 
 ##Documentation
 * [Official documentation](https://github.com/pmacct/pmacct/wiki/Official-documentation)
-* Implementation notes
+* [Implementation notes](https://github.com/pmacct/pmacct/wiki/Implementation-notes)
 
 ##Miscellaneous
 * Links
