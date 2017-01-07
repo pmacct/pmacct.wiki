@@ -1,0 +1,9 @@
+#pmacct wiki
+Welcome to the pmacct ([1](http://www.pmacct.net/), [2](http://githu.com/pmacct/pmacct)) open-documentation effort. It aims to be the place where to mix official documentation, links to external sources related to the project (blog entries, tutorials, presentations, etc.) and collaborative documentation produced over the time by pmacct contributors and enthusiasts.
+
+##Documentation
+* Official documentation
+* Implementation notes
+
+##Miscellaneous
+* Links
