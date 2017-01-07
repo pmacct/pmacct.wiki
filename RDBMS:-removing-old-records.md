@@ -1,5 +1,3 @@
-#RDBMS: removing old records
-
 Lean and mean is the essence of a good data-set. Applying such strategy also encompasses removing old data (maybe at finer time granularities) in order to prevent data-set and associated indexes to grow unnecessarily. This is good practice not only to prevent wasting resources but also to keep healthy query performances against the data-set itself.
 
 The best approach to remove old data is to run a periodical cron job. As deletion of records is a stressful operation for the RDBMS, the suggestion is to identify a quiet period of the day for your specific scenario and spread all such maintenance operations among its duration. It is hence generally not recommended to perform such operations very frequently and spreaded throughout the day (ie. every 5 minutes or every hour).
