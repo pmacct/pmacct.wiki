@@ -1,5 +1,3 @@
-#Finding settlement-free peer’s traffic over transit links
-
 Establishing settlement-free peering links does not always guarantees that all traffic from that peer will be received over those links. Indeed, some traffic from settlement-free peers might arrive over transit provider links. Detecting and measuring this traffic helps operators to correctly manage their peering relationships.
 
 pmacct can integrate telemetry data (IPFIX, NetFlow, sFlow) with policy information to monitor this type of traffic. In this document, we explain how to do it assuming that capturing is done inbound for traffic entering the observed routing domain, and using mysql as a storage backend.
