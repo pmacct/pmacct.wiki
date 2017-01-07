@@ -1,5 +1,3 @@
-#RDBMS: Customising the SQL database schema
-
 A popular misconception is that pmacct comes with some pre-ordered SQL schemas and that's all about it. This is not true in two senses:
 
 * A given SQL table can be optimized to your needs; unused fields can be freely shaved off the schema; primary key and indexes can be rearranged as per your needs.
