@@ -6,4 +6,4 @@ Welcome to the pmacct ([1](http://www.pmacct.net/), [2](https://github.com/pmacc
 * [Implementation notes](https://github.com/pmacct/pmacct/wiki/Implementation-notes)
 
 ##Miscellaneous
-* Links
+* [External Links](https://github.com/pmacct/pmacct/wiki/External-Links)
