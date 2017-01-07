@@ -5,6 +5,11 @@
 * Impact of BGP Filtering on Inter-Domain Routing Policies, RFC 7789 Apr 2016 ([pdf](https://www.rfc-editor.org/pdfrfc/rfc7789.txt.pdf))
 * Implementation of the Service Insights System at DE-CIX, Thomas King (DE-CIX) Oct 2015 @ 27th Euro-IX Forum ([pdf](http://www.pmacct.net/e-DKo-20151026_Implementation_of_the_Service_Insights_System.pdf))
 
+## Articles and interviews
+* Il mito della FIRT (Full Internet Routing Table, Tiziano Tofoni (SSGRR), Dec 2016 (IT) ([html](http://blog.reissromoli.com/2016/12/bgp-firt.html))
+* Arista EOS - BGP Selective Route Download, Jeremy Georges (Arista), Dec 2015 ([html](https://eos.arista.com/arista-eos-bgp-selective-route-download/))
+* pmacct: the traffic analysis tool with unpronounceable name, Ivan Pepelnjak, Aug 2014 ([html](http://blog.ipspace.net/2014/08/pmacct-traffic-analysis-tool-with.html))
+
 ##Tutorials
 
 English:
@@ -16,3 +21,5 @@ French:
 
 German:
 * [IP Traffic Accountig mit pmacct](http://www.nwlab.net/tutorials/pmacctd/pmacct.html)
+
+Help us maintaining this page neat! Do you know of any resource (blog post, paper, presentation, tutorial, etc.) not listed here? Are you the first to spot a broken link? Get in touch! Edit the page or file an [issue](https://github.com/pmacct/pmacct/issues)
