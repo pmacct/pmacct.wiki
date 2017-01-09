@@ -2,6 +2,7 @@
 
 * Exporting Flow Telemetry for Fun and Profit, Nick Hilliard (INEX) Oct 2016 @ RIPE 73 ([key](https://ripe73.ripe.net/presentations/138-inex-ripe-connectwg-2016-10-26.key))
 * Flow statistics at France-IX, Simon Muyal (France-IX) Sep 2016 ([pdf](https://www.franceix.net/static/ag16/presentations/4-technical-overview-part1.pdf))
+* "I Can't Get No Satisfaction": Helping Autonomous Systems Identify Their Unsatisfied Inter-domain Interests, Juan Camilo Cardona (IMDEA) et al. May 2016 ([html](http://eprints.networks.imdea.org/1327/))
 * Impact of BGP Filtering on Inter-Domain Routing Policies, RFC 7789 Apr 2016 ([pdf](https://www.rfc-editor.org/pdfrfc/rfc7789.txt.pdf))
 * Implementation of the Service Insights System at DE-CIX, Thomas King (DE-CIX) Oct 2015 @ 27th Euro-IX Forum ([pdf](http://www.pmacct.net/e-DKo-20151026_Implementation_of_the_Service_Insights_System.pdf))
 
