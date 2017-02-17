@@ -1,5 +1,6 @@
 ##3rd party presentations and papers
 
+* High performance flow analysis using the pmacct-kafka-presto-re:dash pipeline, Kaname Nishizuka (NTT Communications) Jan 2017 @ JANOG 39 (JP) ([pdf](https://www.janog.gr.jp/meeting/janog39/application/files/7014/8481/0318/janog39-traffic-nishizuka-03.pdf))
 * Exporting Flow Telemetry for Fun and Profit, Nick Hilliard (INEX) Oct 2016 @ RIPE 73 ([key](https://ripe73.ripe.net/presentations/138-inex-ripe-connectwg-2016-10-26.key))
 * Flow statistics at France-IX, Simon Muyal (France-IX) Sep 2016 ([pdf](https://www.franceix.net/static/ag16/presentations/4-technical-overview-part1.pdf))
 * "I Can't Get No Satisfaction": Helping Autonomous Systems Identify Their Unsatisfied Inter-domain Interests, Juan Camilo Cardona (IMDEA) et al. May 2016 ([html](http://eprints.networks.imdea.org/1327/))
