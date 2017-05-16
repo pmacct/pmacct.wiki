@@ -12,10 +12,11 @@
 * Arista EOS - BGP Selective Route Download, Jeremy Georges (Arista), Dec 2015 ([html](https://eos.arista.com/arista-eos-bgp-selective-route-download/))
 * pmacct: the traffic analysis tool with unpronounceable name, Ivan Pepelnjak, Aug 2014 ([html](http://blog.ipspace.net/2014/08/pmacct-traffic-analysis-tool-with.html))
 
-##Tutorials
+## Tutorials
 
 English:
 * [Integration of pmacct with ElasticSearch and Kibana](https://blog.pierky.com/integration-of-pmacct-with-elasticsearch-and-kibana/)
+* [pmacct and AS-Stats](https://blog.ohrensessel.net/2016/10/27/pmacct-and-as-stats/)
 * [Evolution of IP Traffic Accounting](http://www.anchor.com.au/hosting/tools/IPTrafficAccounting)
 
 French:
