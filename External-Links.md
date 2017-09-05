@@ -1,4 +1,4 @@
-##3rd party presentations and papers
+## 3rd party presentations and papers
 
 * High performance flow analysis using the pmacct-kafka-presto-re:dash pipeline, Kaname Nishizuka (NTT Communications) Jan 2017 @ JANOG 39 (JP) ([pdf](https://www.janog.gr.jp/meeting/janog39/application/files/7014/8481/0318/janog39-traffic-nishizuka-03.pdf))
 * Exporting Flow Telemetry for Fun and Profit, Nick Hilliard (INEX) Oct 2016 @ RIPE 73 ([key](https://ripe73.ripe.net/presentations/138-inex-ripe-connectwg-2016-10-26.key))
@@ -18,6 +18,7 @@ English:
 * [Integration of pmacct with ElasticSearch and Kibana](https://blog.pierky.com/integration-of-pmacct-with-elasticsearch-and-kibana/)
 * [pmacct and AS-Stats](https://blog.ohrensessel.net/2016/10/27/pmacct-and-as-stats/)
 * [Evolution of IP Traffic Accounting](http://www.anchor.com.au/hosting/tools/IPTrafficAccounting)
+* [A scalable Netflow reporting engine based on OpenSource (pmacct, Cacti and MQ) software]( http://www.pmacct.net/kakeya_scalable_Netflow_reporting_engine_based_on_OpenSource_software.pdf)
 
 French:
 * [pmacct and RRDTool](http://n.e.w.free.fr/tutorial/rrdtool.html)
