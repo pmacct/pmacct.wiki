@@ -18,6 +18,7 @@ English:
 * [Integration of pmacct with ElasticSearch and Kibana](https://blog.pierky.com/integration-of-pmacct-with-elasticsearch-and-kibana/)
 * [pmacct, InfluxDB and Grafana](http://www.afenioux.fr/drupal/en/content/pmacct-sfacct-influxdb-grafana)
 * [pmacct and AS-Stats](https://blog.ohrensessel.net/2016/10/27/pmacct-and-as-stats/)
+* [pmacct to PNDA.IO communication](https://github.com/jbotello7381/pmacct_to_pnda.io)
 * [Evolution of IP Traffic Accounting](http://www.anchor.com.au/hosting/tools/IPTrafficAccounting)
 * [A scalable Netflow reporting engine based on OpenSource (pmacct, Cacti and MQ) software]( http://www.pmacct.net/kakyea_scalable_Netflow_reporting_engine_based_on_OpenSource_software.pdf)
 
