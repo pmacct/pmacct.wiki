@@ -6,6 +6,7 @@ Some tools related to or topped over pmacct. In alphabetical order.
 * [Captrap](http://fatooh.org/captrap/): a set of Perl scripts designed to work with the pmacct and a MySQL database to generate tables and graphs.
 * [FloX (Flow eXplorer)](http://sven.anderson.de/flox/): a simple PHP tool to examine large tables of flow data in a SQL database.
 * [Herbert](http://uowits.github.io/herbert-gui/): an open source traffic accounting & user attribution project
+* [lnetd](https://github.com/cpmarvin/lnetd): dynamic network topology from IGP information
 * [mac-to-peer](https://github.com/pierky/mactopeer): automatically fetch MAC/IP address tables (ARP and IPv6 neighbours) from devices and build MAC address to BGP peer ASN mappings. 
 * [netactuator](https://github.com/stockrt/netactuator): an active network management tool, for graphing individual host activities and make individual host behavior patterns.
 * [opennms-pmacct](https://github.com/yvigara/opennms-pmacct): a opennms module to display and search pmacct data.
