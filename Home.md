@@ -4,6 +4,7 @@ Welcome to the pmacct ([1](http://www.pmacct.net/), [2](https://github.com/pmacc
 ## Documentation
 * [Official documentation](https://github.com/pmacct/pmacct/wiki/Official-documentation)
 * [Implementation notes](https://github.com/pmacct/pmacct/wiki/Implementation-notes)
+* [Streaming Telemetry](https://github.com/pmacct/pmacct/wiki/Streaming-Telemetry)
 
 ## Miscellaneous
 * [Ecosystem](https://github.com/pmacct/pmacct/wiki/Ecosystem)
