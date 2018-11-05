@@ -1,0 +1,1 @@
+[[/images/st_reference_architecture.png]]
