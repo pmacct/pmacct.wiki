@@ -17,10 +17,10 @@
 
 English:
 * [Integration of pmacct with ElasticSearch and Kibana](https://blog.pierky.com/integration-of-pmacct-with-elasticsearch-and-kibana/)
-* [pmacct, InfluxDB and Grafana](http://www.afenioux.fr/drupal/en/content/pmacct-sfacct-influxdb-grafana)
+* [pmacct, InfluxDB and Grafana](https://afenioux.fr/blog/article/pmacct-sfacct-influxdb-grafana)
 * [pmacct and AS-Stats](https://blog.ohrensessel.net/pmacct-and-as-stats/)
-* [pmacct to PNDA.IO communication](https://github.com/jbotello7381/pmacct_to_pnda.io)
-* [Evolution of IP Traffic Accounting](http://www.anchor.com.au/hosting/tools/IPTrafficAccounting)
+* [pmacct and BGP communities (RTBH example)](https://afenioux.fr/blog/article/pmacct-and-bgp-communities-rtbh-example)
+* [RPKI/ROA validation state with pmacct, influxdb and grafana](https://afenioux.fr/blog/article/see-traffic-according-to-rpki-roa-validation-state-with-pmacct)
 * [A scalable Netflow reporting engine based on OpenSource (pmacct, Cacti and MQ) software]( http://www.pmacct.net/kakyea_scalable_Netflow_reporting_engine_based_on_OpenSource_software.pdf)
 
 French:
